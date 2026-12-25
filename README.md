@@ -21,3 +21,16 @@ pnpm db:validate
 pnpm check
 ```
 
+## Purpose
+
+Website công ty NTECH AI: giới thiệu, danh mục kỹ thuật, nội dung, thương mại và trang quản trị. Hiện ở Phase 0, chưa triển khai, chỉ có nội dung demo có nhãn.
+
+## Build and run
+
+```powershell
+pnpm install --frozen-lockfile
+pnpm db:generate
+pnpm check      # lint, typecheck, test, build
+```
+
+Chạy tại chỗ: [docs/runbook/local-development.md](docs/runbook/local-development.md).

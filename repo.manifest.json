@@ -1,0 +1,9 @@
+{
+  "type": "app",
+  "languages": [
+    "typescript",
+    "javascript"
+  ],
+  "docs": {},
+  "lintExclude": []
+}
